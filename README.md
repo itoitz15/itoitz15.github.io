@@ -1,36 +1,25 @@
-# Carlos Itoitz — Personal Portfolio
+# Carlos Itoitz — Portafolio personal
 
-Public source repository for the personal portfolio at [https://itoitz15.github.io](https://itoitz15.github.io/).
+Sitio oficial: **[itoitz15.github.io](https://itoitz15.github.io/)**.
 
-## Overview
+Portafolio profesional de Carlos Itoitz, desarrollado en español para presentar su perfil, capacidades y el ecosistema de productos digitales que está construyendo.
 
-A responsive, premium-style portfolio introducing Carlos Itoitz and three products:
+## Productos principales
 
-- [SkyMarket](https://github.com/itoitz15/SkyMarket) — business management and point of sale.
-- [SkyGourmed](https://github.com/itoitz15/SkyGourmed) — restaurant operations and ingredient inventory.
-- [OpenCodeVideoStudio](https://github.com/itoitz15/OpenCodeVideoStudio) — AI-assisted audiovisual production.
+- **[SkyMarket](https://github.com/itoitz15/SkyMarket):** punto de venta y gestión comercial.
+- **[SkyGourmed](https://github.com/itoitz15/SkyGourmed):** gestión de restaurantes, recetas, insumos y compras.
+- **[OpenCodeVideoStudio](https://github.com/itoitz15/OpenCodeVideoStudio):** estudio audiovisual asistido por inteligencia artificial.
 
-## Features
+## Próximas líneas de producto
 
-- English-first presentation with an English / Spanish language switch.
-- Responsive layout and dark / light theme toggle.
-- Direct links to the three public product overview repositories.
-- Public GitHub profile statistics loaded from the GitHub API.
-- No API keys, private application source code, customer records, or local database files.
+SkyHotel · SkyPlay · SkyVoiceAI · Harvis · MicroApps.
 
-## Technology
+Estas iniciativas se muestran como ideas en exploración, no como productos terminados.
 
-- Semantic HTML
-- CSS
-- Vanilla JavaScript
-- GitHub Pages
+## Tecnologías
 
-## Local preview
+HTML semántico · CSS adaptable · JavaScript · GitHub Pages.
 
-Open `index.html` in a browser or serve this folder with any static HTTP server.
+La publicación se realiza desde la rama `main` y la carpeta raíz. El sitio no contiene código privado de las aplicaciones, bases de datos, credenciales ni información de clientes.
 
-## Deployment
-
-GitHub Pages is configured to deploy from the `main` branch root. Changes to `index.html`, `assets/style.css`, and `assets/app.js` are published as the website.
-
-Built by [Carlos Itoitz](https://github.com/itoitz15).
+Desarrollado por [Carlos Itoitz](https://github.com/itoitz15) · Ayacucho, Perú.
